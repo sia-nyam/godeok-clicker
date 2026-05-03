@@ -1,0 +1,6 @@
+
+version: 1.0.0
+updates: 
+        2026MAY3RD    directory: "/" 
+        schedule:
+        interval: "monthly"
